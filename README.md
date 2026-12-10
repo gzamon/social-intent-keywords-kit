@@ -8,6 +8,11 @@
 - [`data/intent-keywords-6-industries.csv`](./data/intent-keywords-6-industries.csv)：覆盖家装、摄影、本地生活、教育培训、消费品电商、B2B 企业服务 6 大行业的搜索词、问价包含词、防误抓排除词与低打扰跟进思路。
 - [`docs/compliance-pacing-guide.md`](./docs/compliance-pacing-guide.md)：新手 15–20 条小样本测词方法、排除词避坑与合规控频边界说明。
 
+## 实操 SOP（飞书公开模板 · 可直接创建副本）
+把这套词库真正跑起来的四步日常流程，已做成可复制的飞书文档：
+- **小红书 & 抖音 6 大行业评论区获客实操 SOP**：[打开飞书模板](https://my.feishu.cn/wiki/TgOTw2qCMi9cXakX4kfc3E3jnbg)
+- 打开后点右上角「... → 创建副本」，即可保存到你自己的飞书空间，按行业替换词表使用（无需申请权限）。
+
 ## 在线免费工具（免安装直接使用）
 如果你想先在线测试自己的行业规则、规划关键词或估算运营 ROI，可以直接使用以下免费网页工具箱：
 - **小红书免费运营工具箱（意向规则预检 / 关键词规划 / 话术模板 / ROI）**：[https://rpaapp.online/tools/](https://rpaapp.online/tools/)
@@ -20,7 +25,7 @@
   - 官方网站：[https://rpaapp.online/](https://rpaapp.online/)
   - Chrome Web Store：[安装页面](https://chromewebstore.google.com/detail/piejlhcmefdepbgalcongckfomfobokb)
   - 边界说明：独立第三方运营辅助工具，开启意向识别不会自动群发私信，需人工确认后再联系。
-- **自动抖 AutoDouyin**（抖音桌面 Chrome / Edge 扩展 v1.3.30）：
+- **自动抖 AutoDouyin**（抖音桌面 Chrome / Edge 扩展 v1.3.31）：
   - <img src="https://raw.githubusercontent.com/gzamon/social-intent-keywords-kit/main/8610449a-4021-4bdd-85c3-3633bea633a4.png" alt="自动抖" width="420" />  
   - 官方网站：[https://dyauto.rpaapp.online/](https://dyauto.rpaapp.online/)
   - 工具选型对比：[https://dyauto.rpaapp.online/compare/](https://dyauto.rpaapp.online/compare/)
