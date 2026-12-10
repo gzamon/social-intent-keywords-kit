@@ -26,10 +26,10 @@
   - 工具选型对比：[https://dyauto.rpaapp.online/compare/](https://dyauto.rpaapp.online/compare/)
   - Chrome Web Store：[安装页面](https://chromewebstore.google.com/detail/jbhlopemalalemnbjhbfhnifpdnckioc)
   - 边界说明：独立第三方浏览器扩展，非抖音官方产品或企业号官方 API 工具，识别结果需人工复核后启动联系。
-<p>
+- <p>
   <img src="https://raw.githubusercontent.com/gzamon/social-intent-keywords-kit/main/keyword-v1.8.24-b5c7274060.png" alt="自动薯关键词搜索配置" width="420" />
   <img src="https://raw.githubusercontent.com/gzamon/social-intent-keywords-kit/main/intercept-v1.8.24-9613d35007.png" alt="自动薯智能防误截流配置" width="420" />
-</p>
+  </p>
 
 
 
